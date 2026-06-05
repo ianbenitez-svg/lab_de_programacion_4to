@@ -1,0 +1,5 @@
+usuario= int(input("ingrese cuantas horas trabaja por dia:"))
+valor= int(input("ingrese su valor por hora:"))
+valorpordia= (usuario * valor)
+valormensual= (valorpordia * 20)
+print ("su sueldo  durante 20 dias trabajados es de:", valormensual)
